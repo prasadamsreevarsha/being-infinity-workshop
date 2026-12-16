@@ -43,4 +43,5 @@ function randomUser() {
         .catch(function(err) {
             console.log("Error occurred: ",err);
         });
+        
 }
